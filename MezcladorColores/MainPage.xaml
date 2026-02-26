@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MezcladorDeColores.MainPage"
+             Title="Mezclador de Colores">
+
+    <VerticalStackLayout Spacing="15" Padding="20" VerticalOptions="Center">
+
+        <Label Text="Mezclador de Colores RGB"
+               FontSize="32"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Frame x:Name="ColorDisplayFrame"
+               BackgroundColor="Black"
+               HeightRequest="150"
+               WidthRequest="150"
+               CornerRadius="75"
+               HorizontalOptions="Center"
+               BorderColor="LightGray"/>
+
+        <Label Text="Rojo" FontSize="18"/>
+        <Slider x:Name="RedSlider"
+                Minimum="0" Maximum="255"
+                ValueChanged="OnSliderValueChanged" />
+
+        <Label Text="Verde" FontSize="18"/>
+        <Slider x:Name="GreenSlider"
+                Minimum="0" Maximum="255"
+                ValueChanged="OnSliderValueChanged" />
+
+        <Label Text="Azul" FontSize="18"/>
+        <Slider x:Name="BlueSlider"
+                Minimum="0" Maximum="255"
+                ValueChanged="OnSliderValueChanged" />
+
+        <Label x:Name="ColorValueLabel"
+               Text="RGB(0, 0, 0)"
+               HorizontalOptions="Center"
+               FontSize="20"
+               Padding="10"/>
+
+        <Button Text="Color Aleatorio"
+                Clicked="OnRandomClicked"
+                HorizontalOptions="Center"/>
+
+    </VerticalStackLayout>
+</ContentPage>
